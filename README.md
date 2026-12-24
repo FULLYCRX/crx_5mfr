@@ -1,5 +1,7 @@
 # crx_5mfr (FiveM First Response) — v1.0.0
 
+<img width="1344" height="756" alt="5MFR_Banner" src="https://github.com/user-attachments/assets/991879ad-e8dc-448d-8f6c-fcf4755b0fbd" />
+
 **`crx_5mfr`** is a comprehensive, multiplayer **Law Enforcement First Response Framework** built natively for FiveM. Designed from the ground up to rival **LSPDFR**, **Emergency Response Simulator (ERS)**, and **FivePD**, `crx_5mfr` delivers synchronized AI callouts, intelligent traffic stops, persistent ped dialogue, forensic field tests, high-speed pursuits, third-eye suspect interactions, AI police/SWAT/military/EMS/fire backup, prisoner transport, coroner body recovery, a self-contained NPC booking & jailing system, multi-language support, and a persistent **Officer Career Leaderboard**—all running natively on **OneSync Infinity**.
 
 ---

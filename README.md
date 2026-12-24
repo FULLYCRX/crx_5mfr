@@ -8,7 +8,7 @@
 
 ## 🚨 Why crx_5mfr?
 
-<img width="1024" height="1024" alt="5MFR_Logo" src="https://github.com/user-attachments/assets/96b07674-7c18-46fa-bd28-dbd2b1b88ea2" />
+<img width="768" height="400" alt="5MFR_Logo" src="https://github.com/user-attachments/assets/1e85256f-a86c-4d7e-86c1-606a4c0b80af" />
 
 Unlike single-player mods or bloated multi-script setups that desync in multiplayer, **`crx_5mfr`** is built with **auto-detected native bridges** across **QBox (`qbx_core`)**, **QBCore (`qb-core`)**, and **ESX (`es_extended`)**. Every AI suspect, vehicle, traffic stop, dialogue answer, forensic test, pursuit, and callout scene is networked cleanly across connected officers so you can patrol solo or back up fellow deputies without external dispatch or prison dependencies.
 
